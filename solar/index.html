@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get a free solar or battery quote — Oscar Humphery-Smith</title>
+  <meta name="description" content="Request a free solar or battery quote. This page is run by Oscar Humphery-Smith, a sole trader, not a solar installer.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body data-page="solar">
+  <header>
+    <nav class="site" aria-label="Pages">
+      <a href="../index.html">Home</a>
+      <a href="../solar/">Solar and batteries</a>
+      <a href="../removalists/">Removalists</a>
+      <a href="../heat-pumps/">Heat pumps</a>
+    </nav>
+    <p class="who">Run by Oscar Humphery-Smith, sole trader, ABN 21 200 848 345. I am not a tradie and I will not do the installation or the move myself.</p>
+    <h1>Get a free solar or battery quote</h1>
+    <p>If you would like a quote for rooftop solar, a home battery, or both, you can use this page. I am not a solar installer or electrician and I will not design or install a system myself.</p>
+    <p>When a partner is connected, you will tick the consent box and then go to that one partner (or use their form on this page) so they can arrange a quote. I may be paid by that partner if they receive your enquiry. The quote is free, and you do not have to go ahead.</p>
+
+  </header>
+  <main>
+
+    <div id="status-banner" class="banner" role="status"><strong>This page is not taking enquiries yet.</strong> A paying partner has not been connected. Please do not send personal details until a partner is named here and this notice changes.</div>
+
+    <form id="quote-form" class="hidden" action="#" method="post" onsubmit="return false;">
+      <p id="form-status" class="banner">The local form stays off until a form service and a named partner are connected.</p>
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required disabled>
+      <label for="phone">Phone</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required disabled>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required disabled>
+      <div class="row">
+        <div>
+          <label for="suburb">Suburb</label>
+          <input id="suburb" name="suburb" type="text" autocomplete="address-level2" required disabled>
+        </div>
+        <div>
+          <label for="postcode">Postcode</label>
+          <input id="postcode" name="postcode" type="text" inputmode="numeric" autocomplete="postal-code" required disabled maxlength="4" pattern="[0-9]{4}">
+        </div>
+      </div>
+      <label for="notes">Anything the partner should know <span class="hint">(optional)</span></label>
+      <textarea id="notes" name="notes" disabled></textarea>
+      <button type="submit" disabled>Send my enquiry</button>
+    </form>
+
+    <fieldset class="consent">
+      <legend>Consent (required)</legend>
+      <label class="consent-line">
+        <input id="consent" name="consent" type="checkbox" value="yes" required disabled>
+        <span id="consent-text">I understand this page is run by Oscar Humphery-Smith (ABN 21 200 848 345), who is not a tradie and will not do the work himself. I consent to my details being shared with one partner business (the name will be shown here before this page takes enquiries) so I can be contacted with a quote. I understand Oscar may be paid if my enquiry is passed on, and that I do not have to accept any quote.</span>
+      </label>
+    </fieldset>
+
+    <p><a class="btn hidden is-disabled" id="continue-btn" href="#" rel="noopener noreferrer" aria-disabled="true">Continue to the partner to request a quote</a></p>
+
+    <div id="embed-wrap" class="embed-wrap hidden">
+      <p class="sans" style="margin-top:0">The form below is provided by the named partner. Your answers go to them, not to a separate list kept by Oscar, except for any record he needs to handle a privacy or unsubscribe request.</p>
+      <iframe id="partner-frame" class="partner" title="Partner quote form" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <h2>Privacy notice</h2>
+    <div class="privacy">
+      <p>This page is run by Oscar Humphery-Smith (ABN 21 200 848 345). Contact: <a href="mailto:oscar.humpherysmith@gmail.com">oscar.humpherysmith@gmail.com</a>.</p>
+      <p>If you continue to a partner, or if a local form is later turned on, the information you provide (such as your name, phone number, email, suburb, postcode, and notes about the job) is collected so it can be sent to <strong>one partner business</strong> named in the consent box, for the purpose of arranging a quote, and so Oscar can keep a record of the enquiry and of any request to stop contact.</p>
+      <p>Your details will not be sold as a mailing list, and they will not be shared with more than one partner business by Oscar. That partner may, as part of their own service, introduce you to installers or movers they work with — that is explained in the consent box when a partner is connected. You can ask to see, correct or delete your information, or to be added to the unsubscribe list, by emailing Oscar at the address above.</p>
+      <p>If a third-party form provider or an embedded partner form is used, your information may be processed overseas by that provider or partner (for example on servers outside Australia). The partner's name and, if used, the form provider's name will be shown on this page before any enquiry is collected. Oscar will keep enquiry records only as long as needed to pass them on, handle a complaint or unsubscribe request, and meet any legal record-keeping duty.</p>
+      <p>These pages do not use marketing cookies. An embedded partner form may set its own cookies; it is not loaded until you tick the consent box.</p>
+    </div>
+  </main>
+  <footer>
+    <p>Run by Oscar Humphery-Smith, sole trader, ABN 21 200 848 345, Brisbane. Not a trade or installation business. Email <a href="mailto:oscar.humpherysmith@gmail.com">oscar.humpherysmith@gmail.com</a>.</p>
+  </footer>
+  <script src="../config.js" defer></script>
+  <script src="../site.js" defer></script>
+</body>
+</html>
