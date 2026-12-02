@@ -19,12 +19,13 @@ window.LEAD_CONFIG = {
     formAction: ""
   },
   removalists: {
-    partnerName: "",
-    shareNote: "If the partner is Sirelo, they may share your details with matched removalists (Sirelo says up to five). If the partner is Muval, your enquiry goes to Muval's booking platform.",
-    mode: "embed",
+    partnerName: "E Team Removals",
+    shareNote: "Your enquiry is emailed to Oscar, who passes it to E Team Removals only. It is not sent to any other removalist. E Team Removals covers Sydney, Newcastle, Central Coast, Brisbane and Melbourne, and does full home or office moves only (no single items, small jobs or rubbish removal).",
+    mode: "form",
     url: "",
     embedSrc: "",
-    formAction: ""
+    formAction: "https://formsubmit.co/oscar.humpherysmith@gmail.com",
+    formProvider: "FormSubmit (formsubmit.co)"
   },
   heatPumps: {
     partnerName: "",
