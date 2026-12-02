@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Get free removalist quotes — Oscar Humphery-Smith</title>
-  <meta name="description" content="Request free removalist quotes. This page is run by Oscar Humphery-Smith, a sole trader, not a removalist.">
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Request a free quote from E Team Removals for a full home or office move in Sydney, Newcastle, the Central Coast, Brisbane or Melbourne. Run by Oscar Humphery-Smith, a sole trader, not a removalist.">
+  <meta name="robots" content="index, follow">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body data-page="removalists">
@@ -18,45 +18,104 @@
     </nav>
     <p class="who">Run by Oscar Humphery-Smith, sole trader, ABN 21 200 848 345. I am not a tradie and I will not do the installation or the move myself.</p>
     <h1>Get free removalist quotes</h1>
-    <p>If you are moving house and would like quotes from a removalist booking or comparison service, you can use this page. I am not a removalist and I will not move your things myself.</p>
-    <p>When a partner is connected, this page is set up to use their referral link or their embedded quote form (for example a Muval link, or a Sirelo embed once they issue one). You will tick the consent box first. I may be paid if they receive or accept your enquiry. Quotes are free, and you do not have to book.</p>
-    <p>Please note: some moving platforms introduce you to more than one removalist. If that applies, it will be spelled out in the consent box. Oscar still only sends your enquiry to one partner business — the platform itself.</p>
-
+    <p>Moving a whole house, apartment or office in <strong>Sydney, Newcastle, Central Coast, Brisbane or Melbourne</strong>? Fill in the form and your enquiry goes to <strong>one</strong> removalist, E Team Removals, so they can call you with a free quote. You will not be passed around to a list of companies.</p>
+    <p>E Team Removals does full moves only. They do not do single items, small jobs or rubbish removal, so please do not use this form for those.</p>
+    <p>I am not a removalist and I will not move your things myself. I may be paid by E Team Removals for passing on your enquiry. Quotes are free and you do not have to book.</p>
   </header>
   <main>
+    <div id="status-banner" class="banner ready" role="status"><strong>Ready to request a quote.</strong> Please read the consent box and privacy notice first. Your details go to E Team Removals only — not to a list of random businesses.</div>
 
-    <div id="status-banner" class="banner" role="status"><strong>This page is not taking enquiries yet.</strong> A paying partner has not been connected. Please do not send personal details until a partner is named here and this notice changes.</div>
+    <form id="quote-form" action="https://formsubmit.co/oscar.humpherysmith@gmail.com" method="post">
+      <input type="hidden" name="_subject" value="New removalist enquiry (E Team Removals)">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="hidden" name="_next" value="https://oscarhumpherysmith-coder.github.io/Free-Quotes-AU/removalists/thanks.html">
+      <input type="hidden" name="partner" value="E Team Removals">
+      <label class="hidden" for="honey">Leave this blank</label>
+      <input id="honey" type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-    <form id="quote-form" class="hidden" action="#" method="post" onsubmit="return false;">
-      <p id="form-status" class="banner">The local form stays off until a form service and a named partner are connected.</p>
+      <label for="move-type">Type of move</label>
+      <select id="move-type" name="move_type" required>
+        <option value="">Choose one</option>
+        <option value="full_home">Full home or apartment move</option>
+        <option value="full_office">Full office or business move</option>
+        <option value="single_item">Single item only</option>
+        <option value="small_job">Small job (not a full move)</option>
+        <option value="rubbish">Rubbish removal</option>
+      </select>
+      <p id="move-type-message" class="banner hidden" role="status"></p>
+
       <label for="name">Full name</label>
-      <input id="name" name="name" type="text" autocomplete="name" required disabled>
+      <input id="name" name="name" type="text" autocomplete="name" required>
       <label for="phone">Phone</label>
-      <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required disabled>
+      <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
       <label for="email">Email</label>
-      <input id="email" name="email" type="email" autocomplete="email" required disabled>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="from-area">Moving from (area)</label>
+      <select id="from-area" name="moving_from_area" required>
+        <option value="">Choose one</option>
+        <option value="Sydney">Sydney</option>
+        <option value="Newcastle">Newcastle</option>
+        <option value="Central Coast">Central Coast</option>
+        <option value="Brisbane">Brisbane</option>
+        <option value="Melbourne">Melbourne</option>
+      </select>
       <div class="row">
         <div>
-          <label for="suburb">Suburb</label>
-          <input id="suburb" name="suburb" type="text" autocomplete="address-level2" required disabled>
+          <label for="from">Suburb</label>
+          <input id="from" name="moving_from" type="text" autocomplete="address-level2" required>
         </div>
         <div>
-          <label for="postcode">Postcode</label>
-          <input id="postcode" name="postcode" type="text" inputmode="numeric" autocomplete="postal-code" required disabled maxlength="4" pattern="[0-9]{4}">
+          <label for="from-postcode">Postcode</label>
+          <input id="from-postcode" name="from_postcode" type="text" inputmode="numeric" autocomplete="postal-code" required maxlength="4" pattern="[0-9]{4}">
         </div>
       </div>
-      <label for="notes">Anything the partner should know <span class="hint">(optional)</span></label>
-      <textarea id="notes" name="notes" disabled></textarea>
-      <button type="submit" disabled>Send my enquiry</button>
-    </form>
 
-    <fieldset class="consent">
-      <legend>Consent (required)</legend>
-      <label class="consent-line">
-        <input id="consent" name="consent" type="checkbox" value="yes" required disabled>
-        <span id="consent-text">I understand this page is run by Oscar Humphery-Smith (ABN 21 200 848 345), who is not a tradie and will not do the work himself. I consent to my details being shared with one partner business (the name will be shown here before this page takes enquiries) so I can be contacted with a quote. I understand Oscar may be paid if my enquiry is passed on, and that I do not have to accept any quote.</span>
-      </label>
-    </fieldset>
+      <label for="to-area">Moving to (area)</label>
+      <select id="to-area" name="moving_to_area" required>
+        <option value="">Choose one</option>
+        <option value="Sydney">Sydney</option>
+        <option value="Newcastle">Newcastle</option>
+        <option value="Central Coast">Central Coast</option>
+        <option value="Brisbane">Brisbane</option>
+        <option value="Melbourne">Melbourne</option>
+      </select>
+      <div class="row">
+        <div>
+          <label for="to">Suburb</label>
+          <input id="to" name="moving_to" type="text" required>
+        </div>
+        <div>
+          <label for="to-postcode">Postcode</label>
+          <input id="to-postcode" name="to_postcode" type="text" inputmode="numeric" required maxlength="4" pattern="[0-9]{4}">
+        </div>
+      </div>
+
+      <label for="date">Move date (roughly is fine)</label>
+      <input id="date" name="move_date" type="date" required>
+      <label for="size">Property size</label>
+      <select id="size" name="property_size" required>
+        <option value="">Choose one</option>
+        <option>1-bedroom apartment or unit</option>
+        <option>2-bedroom home</option>
+        <option>3-bedroom home</option>
+        <option>4+ bedroom home</option>
+        <option>Office or business</option>
+      </select>
+      <label for="notes">Anything E Team Removals should know <span class="hint">(optional, e.g. stairs, piano, parking)</span></label>
+      <textarea id="notes" name="notes"></textarea>
+
+      <fieldset class="consent">
+        <legend>Consent (required)</legend>
+        <label class="consent-line">
+          <input id="consent" name="consent" type="checkbox" value="yes" required>
+          <span id="consent-text">I understand this page is run by Oscar Humphery-Smith (ABN 21 200 848 345), who is not a tradie and will not do the work himself. I consent to my details being shared with one partner business, E Team Removals, so I can be contacted with a quote. Your enquiry is emailed to Oscar, who passes it to E Team Removals only. It is not sent to any other removalist. E Team Removals covers Sydney, Newcastle, Central Coast, Brisbane and Melbourne, and does full home or office moves only (no single items, small jobs or rubbish removal). I understand Oscar may be paid if my enquiry is passed on, and that I do not have to accept any quote.</span>
+        </label>
+      </fieldset>
+
+      <button type="submit">Send my enquiry to E Team Removals</button>
+    </form>
 
     <p><a class="btn hidden is-disabled" id="continue-btn" href="#" rel="noopener noreferrer" aria-disabled="true">Continue to the partner to request a quote</a></p>
 
@@ -68,10 +127,10 @@
     <h2>Privacy notice</h2>
     <div class="privacy">
       <p>This page is run by Oscar Humphery-Smith (ABN 21 200 848 345). Contact: <a href="mailto:oscar.humpherysmith@gmail.com">oscar.humpherysmith@gmail.com</a>.</p>
-      <p>If you continue to a partner, or if a local form is later turned on, the information you provide (such as your name, phone number, email, suburb, postcode, and notes about the job) is collected so it can be sent to <strong>one partner business</strong> named in the consent box, for the purpose of arranging a quote, and so Oscar can keep a record of the enquiry and of any request to stop contact.</p>
-      <p>Your details will not be sold as a mailing list, and they will not be shared with more than one partner business by Oscar. That partner may, as part of their own service, introduce you to installers or movers they work with — that is explained in the consent box when a partner is connected. You can ask to see, correct or delete your information, or to be added to the unsubscribe list, by emailing Oscar at the address above.</p>
-      <p>If a third-party form provider or an embedded partner form is used, your information may be processed overseas by that provider or partner (for example on servers outside Australia). The partner's name and, if used, the form provider's name will be shown on this page before any enquiry is collected. Oscar will keep enquiry records only as long as needed to pass them on, handle a complaint or unsubscribe request, and meet any legal record-keeping duty.</p>
-      <p>These pages do not use marketing cookies. An embedded partner form may set its own cookies; it is not loaded until you tick the consent box.</p>
+      <p>The information you provide (such as your name, phone number, email, move areas, suburbs, postcodes, move date, property size, and notes about the job) is collected so it can be sent to <strong>one partner business, E Team Removals</strong>, for the purpose of arranging a quote, and so Oscar can keep a record of the enquiry and of any request to stop contact.</p>
+      <p>Your details will not be sold as a mailing list, and they will not be shared with more than one partner business by Oscar. You can ask to see, correct or delete your information, or to be added to the unsubscribe list, by emailing Oscar at the address above.</p>
+      <p>This form is sent using FormSubmit (formsubmit.co). Your information may be processed overseas by that provider (for example on servers outside Australia). Oscar will keep enquiry records only as long as needed to pass them on, handle a complaint or unsubscribe request, and meet any legal record-keeping duty.<span id="form-provider"></span></p>
+      <p>These pages do not use marketing cookies. FormSubmit may process the form submission on its own servers; this page does not load an embedded partner form.</p>
     </div>
   </main>
   <footer>
@@ -79,5 +138,6 @@
   </footer>
   <script src="../config.js" defer></script>
   <script src="../site.js" defer></script>
+  <script src="./filters.js" defer></script>
 </body>
 </html>
